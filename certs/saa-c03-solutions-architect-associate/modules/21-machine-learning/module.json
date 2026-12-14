@@ -1,0 +1,70 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 21,
+  "module_title": "Machine Learning Services",
+  "slide_pages": [
+    568,
+    582
+  ],
+  "slide_topics": [
+    "Amazon Rekognition",
+    "Amazon Rekognition – Content Moderation",
+    "Amazon Transcribe",
+    "Amazon Polly",
+    "Amazon Polly – Lexicon & SSML",
+    "Amazon Translate",
+    "Amazon Lex & Connect",
+    "Amazon Comprehend",
+    "Amazon Comprehend Medical",
+    "Amazon SageMaker AI",
+    "Amazon Kendra",
+    "Amazon Personalize",
+    "Amazon Textract",
+    "AWS Machine Learning - Summary"
+  ],
+  "services": [
+    "Amazon Rekognition",
+    "Amazon Transcribe",
+    "Amazon Polly",
+    "Amazon Translate",
+    "Amazon Lex",
+    "Amazon Connect",
+    "Amazon Comprehend",
+    "Amazon SageMaker AI",
+    "Amazon Kendra",
+    "Amazon Textract"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.2 Design highly available and/or fault-tolerant architectures"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.5 Determine high-performing data ingestion and transformation solutions"
+    },
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.1 Design scalable and loosely coupled architectures"
+    }
+  ],
+  "question_target": 30,
+  "previous_module": "Data & Analytics",
+  "next_module": "Monitoring, Audit & Performance: CloudWatch, EventBridge, CloudTrail, Config",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

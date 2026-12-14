@@ -1,0 +1,94 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 22,
+  "module_title": "Monitoring, Audit & Performance: CloudWatch, EventBridge, CloudTrail, Config",
+  "slide_pages": [
+    583,
+    626
+  ],
+  "slide_topics": [
+    "Amazon CloudWatch Metrics",
+    "CloudWatch Metric Streams",
+    "CloudWatch Logs",
+    "CloudWatch Logs - Sources",
+    "CloudWatch Logs Insights",
+    "CloudWatch Logs – S3 Export",
+    "CloudWatch Logs Subscriptions",
+    "CloudWatch Logs Aggregation",
+    "CloudWatch Logs for EC2",
+    "CloudWatch Logs Agent & Unified Agent",
+    "CloudWatch Unified Agent – Metrics",
+    "CloudWatch Alarms",
+    "CloudWatch Alarm Targets",
+    "CloudWatch Alarms – Composite Alarms",
+    "EC2 Instance Recovery",
+    "CloudWatch Alarm: good to know",
+    "CloudWatch Network Synthetic Monitor",
+    "Amazon EventBridge",
+    "Amazon EventBridge Rules",
+    "Amazon EventBridge – Schema Registry",
+    "Amazon EventBridge – Resource-based Policy",
+    "CloudWatch Container Insights",
+    "CloudWatch Lambda Insights",
+    "CloudWatch Contributor Insights",
+    "CloudWatch Application Insights",
+    "CloudWatch Insights and Operational Visibility",
+    "AWS CloudTrail",
+    "CloudTrail Diagram",
+    "CloudTrail Events",
+    "CloudTrail Insights",
+    "CloudTrail Events Retention",
+    "Amazon EventBridge – Intercept API Calls",
+    "Amazon EventBridge + CloudTrail",
+    "AWS Config",
+    "Config Rules",
+    "AWS Config Resource",
+    "Config Rules – Remediations",
+    "Config Rules – Notifications",
+    "CloudWatch vs CloudTrail vs Config",
+    "For an Elastic Load Balancer"
+  ],
+  "services": [
+    "Amazon CloudWatch",
+    "Amazon EventBridge",
+    "AWS CloudTrail",
+    "AWS Config"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.2 Design highly available and/or fault-tolerant architectures"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.3 Determine appropriate data security controls"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.2 Design high-performing and elastic compute solutions"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.1 Design secure access to AWS resources"
+    }
+  ],
+  "question_target": 50,
+  "previous_module": "Machine Learning Services",
+  "next_module": "Advanced Identity: Organizations, SCPs, IAM Identity Center, Directory Service, Control Tower",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

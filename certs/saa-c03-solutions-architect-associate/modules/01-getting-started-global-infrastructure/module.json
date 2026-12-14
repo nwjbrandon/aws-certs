@@ -1,0 +1,59 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 1,
+  "module_title": "Getting Started: AWS Global Infrastructure",
+  "slide_pages": [
+    14,
+    23
+  ],
+  "slide_topics": [
+    "AWS Cloud History",
+    "AWS Cloud Number Facts",
+    "AWS Cloud Use Cases",
+    "AWS Global Infrastructure",
+    "AWS Regions",
+    "How to choose an AWS Region?",
+    "AWS Availability Zones",
+    "AWS Points of Presence (Edge Locations)",
+    "Tour of the AWS Console"
+  ],
+  "services": [
+    "AWS Regions",
+    "Availability Zones",
+    "Edge locations",
+    "Shared responsibility model"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.1 Design secure access to AWS resources"
+    },
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.2 Design highly available and/or fault-tolerant architectures"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.2 Design cost-optimized compute solutions"
+    }
+  ],
+  "question_target": 20,
+  "previous_module": null,
+  "next_module": "AWS Identity and Access Management (IAM)",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

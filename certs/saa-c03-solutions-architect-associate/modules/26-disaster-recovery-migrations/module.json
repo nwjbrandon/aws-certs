@@ -1,0 +1,81 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 26,
+  "module_title": "Disaster Recovery & Migrations",
+  "slide_pages": [
+    783,
+    809
+  ],
+  "slide_topics": [
+    "Disaster Recovery Overview",
+    "RPO and RTO",
+    "Disaster Recovery Strategies",
+    "Backup and Restore (High RPO)",
+    "Disaster Recovery – Pilot Light",
+    "Warm Standby",
+    "Multi Site / Hot Site Approach",
+    "All AWS Multi Region",
+    "Disaster Recovery Tips",
+    "AWS Elastic Disaster Recovery (DRS)",
+    "DMS – Database Migration Service",
+    "DMS Sources and Targets",
+    "AWS Schema Conversion Tool (SCT)",
+    "DMS - Continuous Replication",
+    "AWS DMS – Multi-AZ Deployment",
+    "RDS & Aurora MySQL Migrations",
+    "RDS & Aurora PostgreSQL Migrations",
+    "On-Premise strategy with AWS",
+    "AWS Backup",
+    "AWS Backup Vault Lock",
+    "AWS Application Discovery Service",
+    "AWS Application Migration Service (MGN)",
+    "VMware Cloud on AWS",
+    "Transferring large amount of data into AWS"
+  ],
+  "services": [
+    "AWS Elastic Disaster Recovery",
+    "AWS DMS",
+    "AWS Schema Conversion Tool",
+    "AWS Backup",
+    "AWS Application Discovery Service",
+    "AWS Application Migration Service",
+    "VMware Cloud on AWS"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.2 Design highly available and/or fault-tolerant architectures"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.1 Design cost-optimized storage solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.3 Design cost-optimized database solutions"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.3 Determine appropriate data security controls"
+    }
+  ],
+  "question_target": 45,
+  "previous_module": "Amazon VPC and Hybrid Networking",
+  "next_module": "More Solutions Architecture: Event Patterns, Caching, IP Blocking, HPC",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

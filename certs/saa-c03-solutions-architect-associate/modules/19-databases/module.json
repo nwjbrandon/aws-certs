@@ -1,0 +1,63 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 19,
+  "module_title": "Choosing the Right Database",
+  "slide_pages": [
+    521,
+    534
+  ],
+  "slide_topics": [
+    "Choosing the Right Database",
+    "Database Types",
+    "Amazon RDS – Summary",
+    "Amazon Aurora – Summary",
+    "Amazon ElastiCache – Summary",
+    "Amazon DynamoDB – Summary",
+    "Amazon S3 – Summary",
+    "DocumentDB",
+    "Amazon Neptune",
+    "Amazon Neptune – Streams",
+    "Amazon Keyspaces (for Apache Cassandra)",
+    "Amazon Timestream",
+    "Amazon Timestream – Architecture"
+  ],
+  "services": [
+    "Amazon RDS",
+    "Amazon Aurora",
+    "Amazon DynamoDB",
+    "Amazon DocumentDB",
+    "Amazon Neptune",
+    "Amazon Keyspaces",
+    "Amazon Timestream",
+    "Amazon ElastiCache"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.3 Determine high-performing database solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.3 Design cost-optimized database solutions"
+    }
+  ],
+  "question_target": 40,
+  "previous_module": "Serverless Architectures",
+  "next_module": "Data & Analytics",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

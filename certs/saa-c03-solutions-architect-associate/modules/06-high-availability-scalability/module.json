@@ -1,0 +1,90 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 6,
+  "module_title": "High Availability & Scalability: ELB and Auto Scaling",
+  "slide_pages": [
+    119,
+    160
+  ],
+  "slide_topics": [
+    "Scalability & High Availability",
+    "Vertical Scalability",
+    "Horizontal Scalability",
+    "High Availability",
+    "High Availability & Scalability For EC2",
+    "What is load balancing?",
+    "Why use a load balancer?",
+    "Why use an Elastic Load Balancer?",
+    "Health Checks",
+    "Types of load balancer on AWS",
+    "Load Balancer Security Groups",
+    "Classic Load Balancers (v1)",
+    "Application Load Balancer (v2)",
+    "Network Load Balancer (v2)",
+    "Network Load Balancer – Target Groups",
+    "Gateway Load Balancer",
+    "Gateway Load Balancer – Target Groups",
+    "Sticky Sessions (Session Affinity)",
+    "Sticky Sessions – Cookie Names",
+    "Cross-Zone Load Balancing",
+    "SSL/TLS - Basics",
+    "Load Balancer - SSL Certificates",
+    "SSL – Server Name Indication (SNI)",
+    "Elastic Load Balancers – SSL Certificates",
+    "Connection Draining",
+    "What’s an Auto Scaling Group?",
+    "Auto Scaling Group in AWS",
+    "Auto Scaling Group in AWS With Load Balancer",
+    "Auto Scaling Group Attributes",
+    "Auto Scaling - CloudWatch Alarms & Scaling",
+    "Auto Scaling Groups – Scaling Policies",
+    "Good metrics to scale on",
+    "Auto Scaling Groups - Scaling Cooldowns"
+  ],
+  "services": [
+    "Elastic Load Balancing",
+    "Amazon EC2 Auto Scaling",
+    "AWS Certificate Manager"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.1 Design scalable and loosely coupled architectures"
+    },
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.2 Design highly available and/or fault-tolerant architectures"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.2 Design high-performing and elastic compute solutions"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.4 Determine high-performing and/or scalable network architectures"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.2 Design cost-optimized compute solutions"
+    }
+  ],
+  "question_target": 60,
+  "previous_module": "EC2 Instance Storage: EBS, AMI, Instance Store, EFS",
+  "next_module": "Amazon RDS, Aurora & ElastiCache",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

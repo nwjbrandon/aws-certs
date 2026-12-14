@@ -1,0 +1,85 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 28,
+  "module_title": "Other Services: CloudFormation, SES, Pinpoint, Systems Manager, Cost Explorer, Outposts, Batch, AppFlow, Amplify",
+  "slide_pages": [
+    832,
+    859
+  ],
+  "slide_topics": [
+    "What is CloudFormation",
+    "Benefits of AWS CloudFormation (1/2)",
+    "Benefits of AWS CloudFormation (2/2)",
+    "CloudFormation + Infrastructure Composer",
+    "CloudFormation – Service Role",
+    "Amazon Simple Email Service (Amazon SES)",
+    "Amazon Pinpoint",
+    "Systems Manager – SSM Session Manager",
+    "Systems Manager – Run Command",
+    "Systems Manager – Patch Manager",
+    "Systems Manager – Maintenance Windows",
+    "Systems Manager - Automation",
+    "Cost Explorer",
+    "Cost Explorer – Monthly Cost by AWS Service",
+    "Cost Explorer– Hourly & Resource Level",
+    "Cost Explorer – Savings Plan",
+    "Cost Explorer – Forecast Usage",
+    "AWS Cost Anomaly Detection",
+    "AWS Outposts",
+    "AWS Batch",
+    "AWS Batch – Simplified Example",
+    "Batch vs Lambda",
+    "Amazon AppFlow",
+    "AWS Amplify - web and mobile applications",
+    "Instance Scheduler on AWS"
+  ],
+  "services": [
+    "AWS CloudFormation",
+    "Amazon SES",
+    "Amazon Pinpoint",
+    "AWS Systems Manager",
+    "AWS Cost Explorer",
+    "AWS Cost Anomaly Detection",
+    "AWS Outposts",
+    "AWS Batch",
+    "Amazon AppFlow",
+    "AWS Amplify"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.2 Design highly available and/or fault-tolerant architectures"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.2 Design cost-optimized compute solutions"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.2 Design high-performing and elastic compute solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.1 Design cost-optimized storage solutions"
+    }
+  ],
+  "question_target": 40,
+  "previous_module": "More Solutions Architecture: Event Patterns, Caching, IP Blocking, HPC",
+  "next_module": "Well-Architected Framework, Trusted Advisor & Whitepapers",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

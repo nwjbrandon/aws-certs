@@ -1,0 +1,57 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 29,
+  "module_title": "Well-Architected Framework, Trusted Advisor & Whitepapers",
+  "slide_pages": [
+    860,
+    866
+  ],
+  "slide_topics": [
+    "Section Overview",
+    "Well Architected Framework",
+    "AWS Well-Architected Tool",
+    "Trusted Advisor",
+    "More Architecture Examples"
+  ],
+  "services": [
+    "AWS Well-Architected Tool",
+    "AWS Trusted Advisor"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.2 Design highly available and/or fault-tolerant architectures"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.1 Design cost-optimized storage solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.2 Design cost-optimized compute solutions"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.1 Design secure access to AWS resources"
+    }
+  ],
+  "question_target": 25,
+  "previous_module": "Other Services: CloudFormation, SES, Pinpoint, Systems Manager, Cost Explorer, Outposts, Batch, AppFlow, Amplify",
+  "next_module": "Exam-Guide Services Not Covered in the Slides",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

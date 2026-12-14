@@ -1,0 +1,9 @@
+[
+  {
+    "code": "SAA-C03",
+    "title": "AWS Certified Solutions Architect - Associate",
+    "path": "certs/saa-c03-solutions-architect-associate",
+    "modules": 30,
+    "mock_exams": 6
+  }
+]

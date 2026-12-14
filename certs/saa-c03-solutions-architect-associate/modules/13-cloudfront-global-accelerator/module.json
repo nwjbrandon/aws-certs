@@ -1,0 +1,64 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 13,
+  "module_title": "Amazon CloudFront & AWS Global Accelerator",
+  "slide_pages": [
+    340,
+    354
+  ],
+  "slide_topics": [
+    "Amazon CloudFront",
+    "CloudFront – Origins",
+    "CloudFront at a high level",
+    "CloudFront – S3 as an Origin",
+    "CloudFront vs S3 Cross Region Replication",
+    "CloudFront – ALB or EC2 as an origin",
+    "CloudFront Geo Restriction",
+    "CloudFront – Cache Invalidations",
+    "Global users for our application",
+    "Unicast IP vs Anycast IP",
+    "AWS Global Accelerator",
+    "AWS Global Accelerator vs CloudFront"
+  ],
+  "services": [
+    "Amazon CloudFront",
+    "AWS Global Accelerator"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.4 Determine high-performing and/or scalable network architectures"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.4 Design cost-optimized network architectures"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.2 Design secure workloads and applications"
+    },
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.1 Design scalable and loosely coupled architectures"
+    }
+  ],
+  "question_target": 35,
+  "previous_module": "Amazon S3: Security (Encryption, CORS, Object Lock, Access Points)",
+  "next_module": "Storage Extras: Snow Family, FSx, Storage Gateway, Transfer Family, DataSync",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

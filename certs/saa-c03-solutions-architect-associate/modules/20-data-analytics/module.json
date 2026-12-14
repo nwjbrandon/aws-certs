@@ -1,0 +1,78 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 20,
+  "module_title": "Data & Analytics",
+  "slide_pages": [
+    535,
+    567
+  ],
+  "slide_topics": [
+    "Amazon Athena",
+    "Amazon Athena – Performance Improvement",
+    "Amazon Athena – Federated Query",
+    "Redshift Overview",
+    "Redshift Cluster",
+    "Redshift – Snapshots & DR",
+    "Loading data into Redshift:",
+    "Redshift Spectrum",
+    "Amazon OpenSearch Service",
+    "OpenSearch patterns",
+    "Amazon EMR",
+    "Amazon EMR – Node types & purchasing",
+    "Amazon QuickSight",
+    "QuickSight Integrations",
+    "QuickSight – Dashboard & Analysis",
+    "AWS Glue",
+    "AWS Glue – Convert data into Parquet format",
+    "Glue Data Catalog: catalog of datasets",
+    "Glue – things to know at a high-level",
+    "AWS Lake Formation",
+    "Amazon Managed Service for Apache Flink",
+    "Amazon Managed Streaming for Apache",
+    "Apache Kafka at a high level",
+    "Kinesis Data Streams vs. Amazon MSK",
+    "Amazon MSK Consumers",
+    "Big Data Ingestion Pipeline",
+    "Big Data Ingestion Pipeline discussion"
+  ],
+  "services": [
+    "Amazon Athena",
+    "Amazon Redshift",
+    "Amazon OpenSearch Service",
+    "Amazon EMR",
+    "Amazon Quick",
+    "AWS Glue",
+    "AWS Lake Formation",
+    "Amazon Managed Service for Apache Flink",
+    "Amazon MSK"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.5 Determine high-performing data ingestion and transformation solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.3 Design cost-optimized database solutions"
+    }
+  ],
+  "question_target": 50,
+  "previous_module": "Choosing the Right Database",
+  "next_module": "Machine Learning Services",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

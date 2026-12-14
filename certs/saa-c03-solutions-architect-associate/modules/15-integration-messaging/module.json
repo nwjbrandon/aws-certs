@@ -1,0 +1,83 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 15,
+  "module_title": "Integration & Messaging: SQS, SNS, Kinesis, Amazon MQ",
+  "slide_pages": [
+    380,
+    418
+  ],
+  "slide_topics": [
+    "Section Introduction",
+    "Amazon SQS",
+    "Amazon SQS – Standard Queue",
+    "SQS – Producing Messages",
+    "SQS – Consuming Messages",
+    "SQS – Multiple EC2 Instances Consumers",
+    "SQS with Auto Scaling Group (ASG)",
+    "SQS to decouple between application tiers",
+    "Amazon SQS - Security",
+    "SQS – Message Visibility Timeout",
+    "Amazon SQS - Long Polling",
+    "Amazon SQS – FIFO Queue",
+    "If the load is too big,",
+    "SQS as a buffer to database writes",
+    "Amazon SNS",
+    "SNS integrates with a lot of AWS services",
+    "Amazon SNS – How to publish",
+    "Amazon SNS – Security",
+    "SNS + SQS: Fan Out",
+    "Application: S3 Events to multiple queues",
+    "Application: SNS to Amazon S3 through",
+    "Amazon SNS – FIFO Topic",
+    "SNS FIFO + SQS FIFO: Fan Out",
+    "SNS – Message Filtering",
+    "Amazon Kinesis Data Streams",
+    "Kinesis Data Streams",
+    "Kinesis Data Streams – Capacity Modes",
+    "Amazon Data Firehose",
+    "Kinesis Data Streams vs Amazon Data Firehose",
+    "SQS vs SNS vs Kinesis",
+    "Amazon MQ",
+    "Amazon MQ – High Availability"
+  ],
+  "services": [
+    "Amazon SQS",
+    "Amazon SNS",
+    "Amazon Kinesis",
+    "Amazon Data Firehose",
+    "Amazon MQ"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.1 Design scalable and loosely coupled architectures"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.2 Design high-performing and elastic compute solutions"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.5 Determine high-performing data ingestion and transformation solutions"
+    }
+  ],
+  "question_target": 60,
+  "previous_module": "Storage Extras: Snow Family, FSx, Storage Gateway, Transfer Family, DataSync",
+  "next_module": "Containers on AWS: ECS, Fargate, ECR, EKS",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

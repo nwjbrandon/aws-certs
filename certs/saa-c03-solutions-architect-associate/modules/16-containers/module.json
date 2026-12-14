@@ -1,0 +1,79 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 16,
+  "module_title": "Containers on AWS: ECS, Fargate, ECR, EKS",
+  "slide_pages": [
+    419,
+    445
+  ],
+  "slide_topics": [
+    "What is Docker?",
+    "Docker on an OS",
+    "Where are Docker images stored?",
+    "Docker vs. Virtual Machines",
+    "Getting Started with Docker",
+    "Docker Containers Management on AWS",
+    "Amazon ECS - EC2 Launch Type",
+    "Amazon ECS – Fargate Launch Type",
+    "Amazon ECS – IAM Roles for ECS",
+    "Amazon ECS – Load Balancer Integrations",
+    "Amazon ECS – Data Volumes (EFS)",
+    "Amazon ECS – Data Volumes (S3 Files)",
+    "ECS Service Auto Scaling",
+    "EC2 Launch Type – Auto Scaling EC2 Instances",
+    "ECS Scaling – Service CPU Usage Example",
+    "ECS tasks invoked by Event Bridge",
+    "ECS tasks invoked by Event Bridge Schedule",
+    "ECS – SQS Queue Example",
+    "ECS – Intercept Stopped Tasks using EventBridge",
+    "Amazon ECR",
+    "Amazon EKS Overview",
+    "Amazon EKS - Diagram",
+    "Amazon EKS – Node Types",
+    "Amazon EKS – Data Volumes",
+    "Amazon ECS Anywhere",
+    "Amazon EKS Anywhere"
+  ],
+  "services": [
+    "Amazon ECS",
+    "AWS Fargate",
+    "Amazon ECR",
+    "Amazon EKS",
+    "Amazon ECS Anywhere",
+    "Amazon EKS Anywhere",
+    "Amazon EKS Distro"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.1 Design scalable and loosely coupled architectures"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.2 Design high-performing and elastic compute solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.2 Design cost-optimized compute solutions"
+    }
+  ],
+  "question_target": 40,
+  "previous_module": "Integration & Messaging: SQS, SNS, Kinesis, Amazon MQ",
+  "next_module": "Serverless: Lambda, DynamoDB, API Gateway, Step Functions, Cognito",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

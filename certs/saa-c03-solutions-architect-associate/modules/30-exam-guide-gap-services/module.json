@@ -1,0 +1,80 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 30,
+  "module_title": "Exam-Guide Services Not Covered in the Slides",
+  "slide_pages": null,
+  "slide_topics": [],
+  "services": [
+    "AWS X-Ray",
+    "AWS Compute Optimizer",
+    "AWS Budgets",
+    "AWS Cost and Usage Report",
+    "AWS Resource Access Manager",
+    "AWS Security Hub",
+    "Amazon Detective",
+    "AWS Artifact",
+    "AWS Client VPN",
+    "AWS Wavelength",
+    "Amazon Managed Grafana",
+    "Amazon Managed Service for Prometheus",
+    "AWS License Manager",
+    "AWS Service Catalog",
+    "AWS Proton",
+    "AWS Data Exchange",
+    "AWS Data Pipeline",
+    "Amazon Kinesis Video Streams",
+    "AWS Device Farm",
+    "AWS Serverless Application Repository",
+    "AWS Health Dashboard",
+    "AWS Auto Scaling"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.1 Design secure access to AWS resources"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.2 Design secure workloads and applications"
+    },
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.2 Design highly available and/or fault-tolerant architectures"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.2 Design high-performing and elastic compute solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.1 Design cost-optimized storage solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.2 Design cost-optimized compute solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.4 Design cost-optimized network architectures"
+    }
+  ],
+  "question_target": 50,
+  "previous_module": "Well-Architected Framework, Trusted Advisor & Whitepapers",
+  "next_module": null,
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

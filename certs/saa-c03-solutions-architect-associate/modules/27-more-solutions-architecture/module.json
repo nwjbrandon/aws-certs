@@ -1,0 +1,73 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 27,
+  "module_title": "More Solutions Architecture: Event Patterns, Caching, IP Blocking, HPC",
+  "slide_pages": [
+    810,
+    831
+  ],
+  "slide_topics": [
+    "Lambda, SNS & SQS",
+    "Fan Out Pattern: deliver to multiple SQS",
+    "S3 Event Notifications",
+    "Amazon EventBridge – Intercept API Calls",
+    "API Gateway – AWS Service Integration",
+    "Caching Strategies",
+    "Blocking an IP address",
+    "Blocking an IP address – with an ALB",
+    "Blocking an IP address – with an NLB",
+    "Blocking an IP address – ALB + WAF",
+    "Blocking an IP address – ALB, CloudFront & WAF",
+    "High Performance Computing (HPC)",
+    "Data Management & Transfer",
+    "Compute and Networking",
+    "Storage",
+    "Automation and Orchestration",
+    "Creating a highly available EC2 instance"
+  ],
+  "services": [
+    "Amazon SNS",
+    "Amazon SQS",
+    "Amazon EventBridge",
+    "AWS WAF",
+    "Elastic Fabric Adapter",
+    "AWS ParallelCluster"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.1 Design scalable and loosely coupled architectures"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.2 Design secure workloads and applications"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.2 Design high-performing and elastic compute solutions"
+    },
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.2 Design highly available and/or fault-tolerant architectures"
+    }
+  ],
+  "question_target": 30,
+  "previous_module": "Disaster Recovery & Migrations",
+  "next_module": "Other Services: CloudFormation, SES, Pinpoint, Systems Manager, Cost Explorer, Outposts, Batch, AppFlow, Amplify",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

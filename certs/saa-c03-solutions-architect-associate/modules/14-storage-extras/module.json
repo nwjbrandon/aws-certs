@@ -1,0 +1,71 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 14,
+  "module_title": "Storage Extras: Snow Family, FSx, Storage Gateway, Transfer Family, DataSync",
+  "slide_pages": [
+    355,
+    379
+  ],
+  "slide_topics": [
+    "AWS Snowball",
+    "Data Migrations with Snowball",
+    "Diagrams",
+    "What is Edge Computing?",
+    "Solution Architecture: Snowball into Glacier",
+    "Amazon FSx – Overview",
+    "Amazon FSx for Windows (File Server)",
+    "Amazon FSx for Lustre",
+    "FSx Lustre - File System Deployment Options",
+    "Amazon FSx for NetApp ONTAP",
+    "Amazon FSx for OpenZFS",
+    "Hybrid Cloud for Storage",
+    "AWS Storage Cloud Native Options",
+    "AWS Storage Gateway",
+    "Amazon S3 File Gateway",
+    "Volume Gateway",
+    "Tape Gateway",
+    "AWS Transfer Family",
+    "AWS DataSync",
+    "Storage Comparison"
+  ],
+  "services": [
+    "AWS Snow Family",
+    "Amazon FSx (all types)",
+    "AWS Storage Gateway",
+    "AWS Transfer Family",
+    "AWS DataSync"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.1 Determine high-performing and/or scalable storage solutions"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.5 Determine high-performing data ingestion and transformation solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.1 Design cost-optimized storage solutions"
+    }
+  ],
+  "question_target": 50,
+  "previous_module": "Amazon CloudFront & AWS Global Accelerator",
+  "next_module": "Integration & Messaging: SQS, SNS, Kinesis, Amazon MQ",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

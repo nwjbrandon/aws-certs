@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+.quiz-history.json
+# Course slides are copyrighted and "not for distribution": keep them and their text local only
+*.pdf
+_sources/slides/

@@ -1,0 +1,879 @@
+{
+  "code": "SAA-C03",
+  "title": "AWS Certified Solutions Architect - Associate",
+  "guide_version": "1.1",
+  "guide_date": "2026-10-29",
+  "format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "source_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
+  "domains": [
+    {
+      "id": "1",
+      "title": "Design Secure Architectures",
+      "weight": 30,
+      "tasks": [
+        {
+          "id": "1.1",
+          "title": "Design secure access to AWS resources",
+          "knowledge": [
+            "Access controls and management across multiple accounts",
+            "AWS federated access and identity services (for example, IAM, AWS IAM Identity Center)",
+            "AWS global infrastructure (for example, Availability Zones, AWS Regions)",
+            "AWS security best practices (for example, the principle of least privilege)",
+            "The AWS shared responsibility model"
+          ],
+          "skills": [
+            "Applying AWS security best practices to IAM users and root users (for example, MFA)",
+            "Designing a flexible authorization model that includes IAM users, groups, roles, and policies",
+            "Designing a role-based access control strategy (for example, AWS STS, role switching, cross-account access)",
+            "Designing a security strategy for multiple AWS accounts (for example, AWS Control Tower, SCPs)",
+            "Determining the appropriate use of resource policies for AWS services",
+            "Determining when to federate a directory service with IAM roles"
+          ]
+        },
+        {
+          "id": "1.2",
+          "title": "Design secure workloads and applications",
+          "knowledge": [
+            "Application configuration and credentials security",
+            "AWS service endpoints",
+            "Control ports, protocols, and network traffic on AWS",
+            "Secure application access",
+            "Security services with appropriate use cases (for example, Amazon Cognito, Amazon GuardDuty, Amazon Macie)",
+            "Threat vectors external to AWS (for example, DDoS, SQL injection)"
+          ],
+          "skills": [
+            "Designing VPC architectures with security components (for example, security groups, route tables, network ACLs, NAT gateways)",
+            "Determining network segmentation strategies (for example, public subnets and private subnets)",
+            "Integrating AWS services to secure applications (for example, AWS Shield, AWS WAF, IAM Identity Center, AWS Secrets Manager)",
+            "Securing external network connections to and from the AWS Cloud (for example, VPN, AWS Direct Connect)"
+          ]
+        },
+        {
+          "id": "1.3",
+          "title": "Determine appropriate data security controls",
+          "knowledge": [
+            "Data access and governance",
+            "Data recovery",
+            "Data retention and classification",
+            "Encryption and appropriate key management"
+          ],
+          "skills": [
+            "Aligning AWS technologies to meet compliance requirements",
+            "Encrypting data at rest (for example, AWS KMS)",
+            "Encrypting data in transit (for example, ACM using TLS)",
+            "Implementing access policies for encryption keys",
+            "Implementing data backups and replications",
+            "Implementing policies for data access, lifecycle, and protection",
+            "Rotating encryption keys and renewing certificates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Design Resilient Architectures",
+      "weight": 26,
+      "tasks": [
+        {
+          "id": "2.1",
+          "title": "Design scalable and loosely coupled architectures",
+          "knowledge": [
+            "API creation and management (for example, Amazon API Gateway, REST API)",
+            "AWS managed services with appropriate use cases (for example, AWS Transfer Family, Amazon SQS, AWS Secrets Manager)",
+            "Caching strategies",
+            "Design principles for microservices (stateless compared with stateful workloads)",
+            "Event-driven architectures",
+            "Horizontal scaling and vertical scaling",
+            "How to appropriately use edge accelerators (for example, CDN)",
+            "How to migrate applications into containers",
+            "Load balancing concepts (for example, ALB)",
+            "Multi-tier architectures",
+            "Queuing and messaging concepts (for example, publish/subscribe)",
+            "Serverless technologies and patterns (for example, AWS Fargate, AWS Lambda)",
+            "Storage types with associated characteristics (object, file, block)",
+            "The orchestration of containers (for example, Amazon ECS, Amazon EKS)",
+            "When to use read replicas",
+            "Workflow orchestration (for example, AWS Step Functions)"
+          ],
+          "skills": [
+            "Designing event-driven, microservice, and/or multi-tier architectures based on requirements",
+            "Determining scaling strategies for components used in an architecture design",
+            "Determining the AWS services required to achieve loose coupling based on requirements",
+            "Determining when to use containers",
+            "Determining when to use serverless technologies and patterns",
+            "Recommending appropriate compute, storage, networking, and database technologies based on requirements",
+            "Using purpose-built AWS services for workloads"
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "Design highly available and/or fault-tolerant architectures",
+          "knowledge": [
+            "AWS global infrastructure (Availability Zones, Regions, Amazon Route 53)",
+            "AWS managed services with appropriate use cases (for example, Amazon Comprehend, Amazon Polly)",
+            "Basic networking concepts (for example, route tables)",
+            "DR strategies (backup and restore, pilot light, warm standby, active-active failover, RPO, RTO)",
+            "Distributed design patterns",
+            "Failover strategies",
+            "Immutable infrastructure",
+            "Load balancing concepts (for example, ALB)",
+            "Proxy concepts (for example, Amazon RDS Proxy)",
+            "Service quotas and throttling (for example, configuring service quotas for a workload in a standby environment)",
+            "Storage options and characteristics (durability, replication)",
+            "Workload visibility (for example, AWS X-Ray)"
+          ],
+          "skills": [
+            "Determining automation strategies to ensure infrastructure integrity",
+            "Determining the AWS services required to provide a highly available and/or fault-tolerant architecture across Regions or AZs",
+            "Identifying metrics based on business requirements to deliver a highly available solution",
+            "Implementing designs to mitigate single points of failure",
+            "Implementing strategies to ensure the durability and availability of data (for example, backups)",
+            "Selecting an appropriate DR strategy to meet business requirements",
+            "Using AWS services that improve the reliability of legacy applications and applications not built for the cloud",
+            "Using purpose-built AWS services for workloads"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Design High-Performing Architectures",
+      "weight": 24,
+      "tasks": [
+        {
+          "id": "3.1",
+          "title": "Determine high-performing and/or scalable storage solutions",
+          "knowledge": [
+            "Hybrid storage solutions to meet business requirements",
+            "Storage services with appropriate use cases (for example, Amazon S3, Amazon EFS, Amazon EBS)",
+            "Storage types with associated characteristics (object, file, block)"
+          ],
+          "skills": [
+            "Determining storage services and configurations that meet performance demands",
+            "Determining storage services that can scale to accommodate future needs"
+          ]
+        },
+        {
+          "id": "3.2",
+          "title": "Design high-performing and elastic compute solutions",
+          "knowledge": [
+            "AWS compute services with appropriate use cases (for example, AWS Batch, Amazon EMR, AWS Fargate)",
+            "Distributed computing concepts supported by AWS global infrastructure and edge services",
+            "Queuing and messaging concepts (for example, publish/subscribe)",
+            "Scalability capabilities with appropriate use cases (Amazon EC2 Auto Scaling, AWS Auto Scaling)",
+            "Serverless technologies and patterns (AWS Lambda, Fargate)",
+            "The orchestration of containers (Amazon ECS, Amazon EKS)"
+          ],
+          "skills": [
+            "Decoupling workloads so that components can scale independently",
+            "Identifying metrics and conditions to perform scaling actions",
+            "Selecting the appropriate compute options and features (for example, EC2 instance types)",
+            "Selecting the appropriate resource type and size (for example, the amount of Lambda memory)"
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "Determine high-performing database solutions",
+          "knowledge": [
+            "AWS global infrastructure (AZs, Regions)",
+            "Caching strategies and services (for example, Amazon ElastiCache)",
+            "Data access patterns (read-intensive compared with write-intensive)",
+            "Database capacity planning (capacity units, instance types, Provisioned IOPS)",
+            "Database connections and proxies",
+            "Database engines with appropriate use cases (heterogeneous and homogeneous migrations)",
+            "Database replication (for example, read replicas)",
+            "Database types and services (serverless, relational compared with non-relational, in-memory)"
+          ],
+          "skills": [
+            "Configuring read replicas to meet business requirements",
+            "Designing database architectures",
+            "Determining an appropriate database engine (for example, MySQL compared with PostgreSQL)",
+            "Determining an appropriate database type (for example, Amazon Aurora, Amazon DynamoDB)",
+            "Integrating caching to meet business requirements"
+          ]
+        },
+        {
+          "id": "3.4",
+          "title": "Determine high-performing and/or scalable network architectures",
+          "knowledge": [
+            "Edge networking services with appropriate use cases (Amazon CloudFront, AWS Global Accelerator)",
+            "How to design network architecture (subnet tiers, routing, IP addressing)",
+            "Load balancing concepts (for example, ALB)",
+            "Network connection options (AWS VPN, AWS Direct Connect, AWS PrivateLink)"
+          ],
+          "skills": [
+            "Creating a network topology for various architectures (global, hybrid, multi-tier)",
+            "Determining network configurations that can scale to accommodate future needs",
+            "Determining the appropriate placement of resources to meet business requirements",
+            "Selecting the appropriate load balancing strategy"
+          ]
+        },
+        {
+          "id": "3.5",
+          "title": "Determine high-performing data ingestion and transformation solutions",
+          "knowledge": [
+            "Data analytics and visualization services (Amazon Athena, AWS Lake Formation, Amazon Quick)",
+            "Data ingestion patterns (for example, frequency)",
+            "Data transfer services (AWS DataSync, AWS Storage Gateway)",
+            "Data transformation services (for example, AWS Glue)",
+            "Secure access to ingestion access points",
+            "Sizes and speeds needed to meet business requirements",
+            "Streaming data services (for example, Amazon Kinesis)"
+          ],
+          "skills": [
+            "Building and securing data lakes",
+            "Designing data streaming architectures",
+            "Designing data transfer solutions",
+            "Implementing visualization strategies",
+            "Selecting appropriate compute options for data processing (for example, Amazon EMR)",
+            "Selecting appropriate configurations for ingestion",
+            "Transforming data between formats (for example, .csv to .parquet)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Design Cost-Optimized Architectures",
+      "weight": 20,
+      "tasks": [
+        {
+          "id": "4.1",
+          "title": "Design cost-optimized storage solutions",
+          "knowledge": [
+            "Access options (for example, S3 Requester Pays)",
+            "AWS cost management service features (cost allocation tags, multi-account billing)",
+            "AWS cost management tools (AWS Cost Explorer, AWS Budgets, AWS Cost and Usage Report)",
+            "AWS storage services (Amazon FSx, Amazon EFS, Amazon S3, Amazon EBS)",
+            "Backup strategies",
+            "Block storage options (HDD and SSD volume types)",
+            "Data lifecycles",
+            "Hybrid storage options (AWS DataSync, AWS Transfer Family, AWS Storage Gateway)",
+            "Storage access patterns",
+            "Storage tiering (for example, cold tiering for object storage)",
+            "Storage types (object, file, block)"
+          ],
+          "skills": [
+            "Designing appropriate storage strategies (batch uploads to S3 compared with individual uploads)",
+            "Determining the correct storage size for a workload",
+            "Determining the lowest cost method of transferring data for a workload to AWS storage",
+            "Determining when storage auto scaling is required",
+            "Managing S3 object lifecycles",
+            "Selecting the appropriate backup and/or archival solution",
+            "Selecting the appropriate service for data migration to storage services",
+            "Selecting the appropriate storage tier",
+            "Selecting the correct data lifecycle for storage",
+            "Selecting the most cost-effective storage service for a workload"
+          ]
+        },
+        {
+          "id": "4.2",
+          "title": "Design cost-optimized compute solutions",
+          "knowledge": [
+            "AWS cost management service features (cost allocation tags, multi-account billing)",
+            "AWS cost management tools (Cost Explorer, Budgets, Cost and Usage Report)",
+            "AWS global infrastructure (AZs, Regions)",
+            "AWS purchasing options (Spot Instances, Reserved Instances, Savings Plans)",
+            "Distributed compute strategies (for example, edge processing)",
+            "Hybrid compute options (for example, AWS Outposts)",
+            "Instance types, families, and sizes (memory optimized, compute optimized, virtualization)",
+            "Optimization of compute utilization (containers, serverless computing, microservices)",
+            "Scaling strategies (auto scaling, hibernation)"
+          ],
+          "skills": [
+            "Determining an appropriate load balancing strategy (ALB Layer 7 compared with NLB Layer 4 compared with Gateway Load Balancer)",
+            "Determining appropriate scaling methods and strategies for elastic workloads (horizontal compared with vertical, EC2 hibernation)",
+            "Determining cost-effective AWS compute services (AWS Lambda, Amazon EC2, AWS Fargate)",
+            "Determining the required availability for different classes of workloads (production, non-production)",
+            "Selecting the appropriate instance family for a workload",
+            "Selecting the appropriate instance size for a workload"
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": "Design cost-optimized database solutions",
+          "knowledge": [
+            "AWS cost management service features",
+            "AWS cost management tools",
+            "Caching strategies",
+            "Data retention policies",
+            "Database capacity planning (for example, capacity units)",
+            "Database connections and proxies",
+            "Database engines (heterogeneous and homogeneous migrations)",
+            "Database replication (for example, read replicas)",
+            "Database types and services (relational compared with non-relational, Amazon Aurora, Amazon DynamoDB)"
+          ],
+          "skills": [
+            "Designing appropriate backup and retention policies (for example, snapshot frequency)",
+            "Determining an appropriate database engine (MySQL compared with PostgreSQL)",
+            "Determining cost-effective AWS database services (DynamoDB compared with Amazon RDS, serverless)",
+            "Determining cost-effective AWS database types (time series format, columnar format)",
+            "Migrating database schemas and data to different locations and/or different database engines"
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": "Design cost-optimized network architectures",
+          "knowledge": [
+            "AWS cost management service features",
+            "AWS cost management tools",
+            "Load balancing concepts (for example, ALB)",
+            "NAT gateways (NAT instance costs compared with NAT gateway costs)",
+            "Network connectivity (private lines, dedicated lines, VPNs)",
+            "Network routing, topology, and peering (AWS Transit Gateway, VPC peering)",
+            "Network services with appropriate use cases (for example, DNS)"
+          ],
+          "skills": [
+            "Configuring appropriate NAT gateway types (a single shared NAT gateway compared with NAT gateways for each AZ)",
+            "Configuring appropriate network connections (Direct Connect compared with VPN compared with internet)",
+            "Configuring network routes to minimize network transfer costs (Region to Region, AZ to AZ, private to public, Global Accelerator, VPC endpoints)",
+            "Determining strategic needs for CDNs and edge caching",
+            "Reviewing existing workloads for network optimizations",
+            "Selecting an appropriate throttling strategy",
+            "Selecting the appropriate bandwidth allocation for a network device (single VPN compared with multiple VPNs, Direct Connect speed)"
+          ]
+        }
+      ]
+    }
+  ],
+  "in_scope_services": {
+    "Analytics": [
+      "Amazon Athena",
+      "AWS Data Exchange",
+      "AWS Data Pipeline",
+      "Amazon EMR",
+      "AWS Glue",
+      "Amazon Kinesis",
+      "AWS Lake Formation",
+      "Amazon MSK",
+      "Amazon OpenSearch Service",
+      "Amazon Quick",
+      "Amazon Redshift"
+    ],
+    "Application Integration": [
+      "Amazon AppFlow",
+      "Amazon EventBridge",
+      "Amazon MQ",
+      "Amazon SNS",
+      "Amazon SQS",
+      "AWS Step Functions"
+    ],
+    "AWS Cost Management": [
+      "AWS Budgets",
+      "AWS Cost and Usage Report",
+      "AWS Cost Explorer",
+      "Savings Plans"
+    ],
+    "Compute": [
+      "AWS Batch",
+      "Amazon EC2",
+      "Amazon EC2 Auto Scaling",
+      "AWS Elastic Beanstalk",
+      "AWS Outposts",
+      "AWS Serverless Application Repository",
+      "VMware Cloud on AWS",
+      "AWS Wavelength"
+    ],
+    "Containers": [
+      "Amazon ECR",
+      "Amazon ECS",
+      "Amazon ECS Anywhere",
+      "Amazon EKS",
+      "Amazon EKS Anywhere",
+      "Amazon EKS Distro"
+    ],
+    "Database": [
+      "Amazon Aurora",
+      "Amazon Aurora Serverless",
+      "Amazon DocumentDB",
+      "Amazon DynamoDB",
+      "Amazon ElastiCache",
+      "Amazon Keyspaces",
+      "Amazon Neptune",
+      "Amazon RDS",
+      "Amazon Redshift"
+    ],
+    "Developer Tools": [
+      "AWS X-Ray"
+    ],
+    "Front-End Web and Mobile": [
+      "AWS Amplify",
+      "Amazon API Gateway",
+      "AWS Device Farm"
+    ],
+    "Machine Learning": [
+      "Amazon Comprehend",
+      "Amazon Lex",
+      "Amazon Polly",
+      "Amazon Rekognition",
+      "Amazon SageMaker AI",
+      "Amazon Textract",
+      "Amazon Transcribe",
+      "Amazon Translate"
+    ],
+    "Management and Governance": [
+      "AWS Auto Scaling",
+      "AWS CLI",
+      "AWS CloudFormation",
+      "AWS CloudTrail",
+      "Amazon CloudWatch",
+      "AWS Compute Optimizer",
+      "AWS Config",
+      "AWS Control Tower",
+      "AWS Health Dashboard",
+      "AWS License Manager",
+      "Amazon Managed Grafana",
+      "Amazon Managed Service for Prometheus",
+      "AWS Management Console",
+      "AWS Organizations",
+      "AWS Proton",
+      "AWS Service Catalog",
+      "AWS Systems Manager",
+      "AWS Well-Architected Tool"
+    ],
+    "Media Services": [
+      "Amazon Kinesis Video Streams"
+    ],
+    "Migration and Transfer": [
+      "AWS Application Discovery Service",
+      "AWS Application Migration Service",
+      "AWS DataSync",
+      "AWS DMS",
+      "AWS Snow Family",
+      "AWS Transfer Family"
+    ],
+    "Networking and Content Delivery": [
+      "AWS Client VPN",
+      "Amazon CloudFront",
+      "AWS Direct Connect",
+      "Elastic Load Balancing",
+      "AWS Global Accelerator",
+      "AWS PrivateLink",
+      "Amazon Route 53",
+      "AWS Site-to-Site VPN",
+      "AWS Transit Gateway",
+      "Amazon VPC"
+    ],
+    "Security, Identity, and Compliance": [
+      "AWS Artifact",
+      "AWS Certificate Manager",
+      "AWS CloudHSM",
+      "Amazon Cognito",
+      "Amazon Detective",
+      "AWS Directory Service",
+      "AWS Firewall Manager",
+      "Amazon GuardDuty",
+      "AWS IAM Identity Center",
+      "Amazon Inspector",
+      "AWS KMS",
+      "Amazon Macie",
+      "AWS Network Firewall",
+      "AWS Resource Access Manager",
+      "AWS Secrets Manager",
+      "AWS Security Hub",
+      "AWS Shield",
+      "AWS WAF",
+      "IAM"
+    ],
+    "Serverless": [
+      "AWS Fargate",
+      "AWS Lambda"
+    ],
+    "Storage": [
+      "AWS Backup",
+      "Amazon EBS",
+      "Amazon EFS",
+      "Amazon FSx (all types)",
+      "Amazon S3",
+      "Amazon S3 Glacier",
+      "AWS Storage Gateway"
+    ]
+  },
+  "out_of_scope_services": [
+    "Amazon MWAA",
+    "Amazon Lightsail",
+    "Amazon RDS on VMware",
+    "AWS CDK",
+    "AWS CloudShell",
+    "AWS CodeArtifact",
+    "AWS CodeBuild",
+    "AWS CodeCommit",
+    "AWS CodeDeploy",
+    "Amazon Corretto",
+    "AWS Fault Injection Service",
+    "AWS Tools and SDKs",
+    "Amazon Location Service",
+    "Amazon GameLift",
+    "All IoT services",
+    "Apache MXNet on AWS",
+    "AWS Deep Learning AMIs",
+    "AWS Deep Learning Containers",
+    "Amazon HealthLake",
+    "AWS Inferentia",
+    "Amazon Personalize",
+    "PyTorch on AWS",
+    "TensorFlow on AWS",
+    "AWS Console Mobile Application",
+    "AWS Distro for OpenTelemetry",
+    "AWS Elemental (all)",
+    "Amazon IVS",
+    "Migration Evaluator",
+    "AWS Cloud Map",
+    "Amazon Braket",
+    "AWS Ground Station"
+  ],
+  "modules": [
+    {
+      "number": 1,
+      "slug": "01-getting-started-global-infrastructure",
+      "title": "Getting Started: AWS Global Infrastructure",
+      "tasks": [
+        "1.1",
+        "2.2",
+        "4.2"
+      ],
+      "question_target": 20
+    },
+    {
+      "number": 2,
+      "slug": "02-iam",
+      "title": "AWS Identity and Access Management (IAM)",
+      "tasks": [
+        "1.1"
+      ],
+      "question_target": 40
+    },
+    {
+      "number": 3,
+      "slug": "03-ec2-basics",
+      "title": "Amazon EC2: Basics",
+      "tasks": [
+        "3.2",
+        "4.2",
+        "1.2"
+      ],
+      "question_target": 50
+    },
+    {
+      "number": 4,
+      "slug": "04-ec2-associate",
+      "title": "Amazon EC2: Associate (IPs, Placement Groups, ENI, Hibernate)",
+      "tasks": [
+        "3.2",
+        "3.4",
+        "4.2"
+      ],
+      "question_target": 30
+    },
+    {
+      "number": 5,
+      "slug": "05-ec2-instance-storage",
+      "title": "EC2 Instance Storage: EBS, AMI, Instance Store, EFS",
+      "tasks": [
+        "3.1",
+        "4.1",
+        "1.3"
+      ],
+      "question_target": 50
+    },
+    {
+      "number": 6,
+      "slug": "06-high-availability-scalability",
+      "title": "High Availability & Scalability: ELB and Auto Scaling",
+      "tasks": [
+        "2.1",
+        "2.2",
+        "3.2",
+        "3.4",
+        "4.2"
+      ],
+      "question_target": 60
+    },
+    {
+      "number": 7,
+      "slug": "07-rds-aurora-elasticache",
+      "title": "Amazon RDS, Aurora & ElastiCache",
+      "tasks": [
+        "3.3",
+        "2.2",
+        "4.3",
+        "1.3"
+      ],
+      "question_target": 60
+    },
+    {
+      "number": 8,
+      "slug": "08-route-53",
+      "title": "Amazon Route 53",
+      "tasks": [
+        "2.2",
+        "3.4",
+        "4.4"
+      ],
+      "question_target": 45
+    },
+    {
+      "number": 9,
+      "slug": "09-classic-solutions-architecture",
+      "title": "Classic Solutions Architecture and Elastic Beanstalk",
+      "tasks": [
+        "2.1",
+        "2.2",
+        "3.2"
+      ],
+      "question_target": 30
+    },
+    {
+      "number": 10,
+      "slug": "10-s3-fundamentals",
+      "title": "Amazon S3: Fundamentals and Storage Classes",
+      "tasks": [
+        "3.1",
+        "4.1",
+        "1.3",
+        "2.2"
+      ],
+      "question_target": 50
+    },
+    {
+      "number": 11,
+      "slug": "11-s3-advanced",
+      "title": "Amazon S3: Advanced (Lifecycle, Events, Performance, Batch, Storage Lens)",
+      "tasks": [
+        "4.1",
+        "3.1",
+        "2.1"
+      ],
+      "question_target": 40
+    },
+    {
+      "number": 12,
+      "slug": "12-s3-security",
+      "title": "Amazon S3: Security (Encryption, CORS, Object Lock, Access Points)",
+      "tasks": [
+        "1.3",
+        "1.1",
+        "1.2"
+      ],
+      "question_target": 50
+    },
+    {
+      "number": 13,
+      "slug": "13-cloudfront-global-accelerator",
+      "title": "Amazon CloudFront & AWS Global Accelerator",
+      "tasks": [
+        "3.4",
+        "4.4",
+        "1.2",
+        "2.1"
+      ],
+      "question_target": 35
+    },
+    {
+      "number": 14,
+      "slug": "14-storage-extras",
+      "title": "Storage Extras: Snow Family, FSx, Storage Gateway, Transfer Family, DataSync",
+      "tasks": [
+        "3.1",
+        "3.5",
+        "4.1"
+      ],
+      "question_target": 50
+    },
+    {
+      "number": 15,
+      "slug": "15-integration-messaging",
+      "title": "Integration & Messaging: SQS, SNS, Kinesis, Amazon MQ",
+      "tasks": [
+        "2.1",
+        "3.2",
+        "3.5"
+      ],
+      "question_target": 60
+    },
+    {
+      "number": 16,
+      "slug": "16-containers",
+      "title": "Containers on AWS: ECS, Fargate, ECR, EKS",
+      "tasks": [
+        "2.1",
+        "3.2",
+        "4.2"
+      ],
+      "question_target": 40
+    },
+    {
+      "number": 17,
+      "slug": "17-serverless-overview",
+      "title": "Serverless: Lambda, DynamoDB, API Gateway, Step Functions, Cognito",
+      "tasks": [
+        "2.1",
+        "3.2",
+        "3.3",
+        "1.2",
+        "4.2"
+      ],
+      "question_target": 70
+    },
+    {
+      "number": 18,
+      "slug": "18-serverless-architectures",
+      "title": "Serverless Architectures",
+      "tasks": [
+        "2.1",
+        "3.4",
+        "1.2"
+      ],
+      "question_target": 30
+    },
+    {
+      "number": 19,
+      "slug": "19-databases",
+      "title": "Choosing the Right Database",
+      "tasks": [
+        "3.3",
+        "4.3"
+      ],
+      "question_target": 40
+    },
+    {
+      "number": 20,
+      "slug": "20-data-analytics",
+      "title": "Data & Analytics",
+      "tasks": [
+        "3.5",
+        "4.3"
+      ],
+      "question_target": 50
+    },
+    {
+      "number": 21,
+      "slug": "21-machine-learning",
+      "title": "Machine Learning Services",
+      "tasks": [
+        "2.2",
+        "3.5",
+        "2.1"
+      ],
+      "question_target": 30
+    },
+    {
+      "number": 22,
+      "slug": "22-monitoring-audit-performance",
+      "title": "Monitoring, Audit & Performance: CloudWatch, EventBridge, CloudTrail, Config",
+      "tasks": [
+        "2.2",
+        "1.3",
+        "3.2",
+        "1.1"
+      ],
+      "question_target": 50
+    },
+    {
+      "number": 23,
+      "slug": "23-advanced-identity",
+      "title": "Advanced Identity: Organizations, SCPs, IAM Identity Center, Directory Service, Control Tower",
+      "tasks": [
+        "1.1"
+      ],
+      "question_target": 45
+    },
+    {
+      "number": 24,
+      "slug": "24-security-encryption",
+      "title": "Security & Encryption: KMS, SSM Parameter Store, Secrets Manager, ACM, CloudHSM, WAF, Shield, GuardDuty, Inspector, Macie",
+      "tasks": [
+        "1.2",
+        "1.3"
+      ],
+      "question_target": 65
+    },
+    {
+      "number": 25,
+      "slug": "25-vpc",
+      "title": "Amazon VPC and Hybrid Networking",
+      "tasks": [
+        "1.2",
+        "3.4",
+        "4.4"
+      ],
+      "question_target": 80
+    },
+    {
+      "number": 26,
+      "slug": "26-disaster-recovery-migrations",
+      "title": "Disaster Recovery & Migrations",
+      "tasks": [
+        "2.2",
+        "4.1",
+        "4.3",
+        "1.3"
+      ],
+      "question_target": 45
+    },
+    {
+      "number": 27,
+      "slug": "27-more-solutions-architecture",
+      "title": "More Solutions Architecture: Event Patterns, Caching, IP Blocking, HPC",
+      "tasks": [
+        "2.1",
+        "1.2",
+        "3.2",
+        "2.2"
+      ],
+      "question_target": 30
+    },
+    {
+      "number": 28,
+      "slug": "28-other-services",
+      "title": "Other Services: CloudFormation, SES, Pinpoint, Systems Manager, Cost Explorer, Outposts, Batch, AppFlow, Amplify",
+      "tasks": [
+        "2.2",
+        "4.2",
+        "3.2",
+        "4.1"
+      ],
+      "question_target": 40
+    },
+    {
+      "number": 29,
+      "slug": "29-well-architected-whitepapers",
+      "title": "Well-Architected Framework, Trusted Advisor & Whitepapers",
+      "tasks": [
+        "2.2",
+        "4.1",
+        "4.2",
+        "1.1"
+      ],
+      "question_target": 25
+    },
+    {
+      "number": 30,
+      "slug": "30-exam-guide-gap-services",
+      "title": "Exam-Guide Services Not Covered in the Slides",
+      "tasks": [
+        "1.1",
+        "1.2",
+        "2.2",
+        "3.2",
+        "4.1",
+        "4.2",
+        "4.4"
+      ],
+      "question_target": 50
+    }
+  ]
+}

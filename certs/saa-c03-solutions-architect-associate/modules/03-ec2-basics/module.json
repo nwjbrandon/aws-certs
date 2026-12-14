@@ -1,0 +1,84 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 3,
+  "module_title": "Amazon EC2: Basics",
+  "slide_pages": [
+    41,
+    77
+  ],
+  "slide_topics": [
+    "Amazon EC2",
+    "EC2 sizing & configuration options",
+    "EC2 User Data",
+    "Hands-On:",
+    "EC2 Instance Types - Overview",
+    "EC2 Instance Types – General Purpose",
+    "EC2 Instance Types – Compute Optimized",
+    "EC2 Instance Types – Memory Optimized",
+    "EC2 Instance Types – Storage Optimized",
+    "EC2 Instance Types: example",
+    "Introduction to Security Groups",
+    "Security Groups",
+    "Referencing other security groups",
+    "Classic Ports to know",
+    "SSH Summary Table",
+    "Which Lectures to watch",
+    "SSH troubleshooting",
+    "How to SSH into your EC2 Instance",
+    "EC2 Instance Connect",
+    "EC2 Instances Purchasing Options",
+    "EC2 On Demand",
+    "EC2 Reserved Instances",
+    "EC2 Savings Plans",
+    "EC2 Spot Instances",
+    "EC2 Dedicated Hosts",
+    "EC2 Dedicated Instances",
+    "EC2 Capacity Reservations",
+    "Which purchasing option is right for me?",
+    "Price Comparison",
+    "EC2 Spot Instance Requests",
+    "EC2 Spot Instances Pricing",
+    "How to terminate Spot Instances?",
+    "Spot Fleets"
+  ],
+  "services": [
+    "Amazon EC2",
+    "Security groups",
+    "Savings Plans",
+    "Spot Instances",
+    "Reserved Instances"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.2 Design high-performing and elastic compute solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.2 Design cost-optimized compute solutions"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.2 Design secure workloads and applications"
+    }
+  ],
+  "question_target": 50,
+  "previous_module": "AWS Identity and Access Management (IAM)",
+  "next_module": "Amazon EC2: Associate (IPs, Placement Groups, ENI, Hibernate)",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

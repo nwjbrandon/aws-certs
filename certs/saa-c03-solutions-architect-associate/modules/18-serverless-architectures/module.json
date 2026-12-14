@@ -1,0 +1,73 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 18,
+  "module_title": "Serverless Architectures",
+  "slide_pages": [
+    499,
+    520
+  ],
+  "slide_topics": [
+    "Mobile application: MyTodoList",
+    "Mobile app: REST API layer",
+    "Mobile app: giving users access to S3",
+    "Mobile app: high read throughput, static data",
+    "Mobile app: caching at the API Gateway",
+    "In this lecture",
+    "Serverless hosted website: MyBlog.com",
+    "Serving static content, globally",
+    "Serving static content, globally, securely",
+    "Adding a public serverless REST API",
+    "Leveraging DynamoDB Global Tables",
+    "User Welcome email flow",
+    "Thumbnail Generation flow",
+    "AWS Hosted Website Summary",
+    "Micro Services architecture",
+    "Micro Services Environment",
+    "Discussions on Micro Services",
+    "Software updates offloading",
+    "Our application current state",
+    "Easy way to fix things!",
+    "Why CloudFront?"
+  ],
+  "services": [
+    "AWS Lambda",
+    "Amazon API Gateway",
+    "Amazon DynamoDB",
+    "Amazon CloudFront",
+    "Amazon Cognito",
+    "Amazon SES"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.1 Design scalable and loosely coupled architectures"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.4 Determine high-performing and/or scalable network architectures"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.2 Design secure workloads and applications"
+    }
+  ],
+  "question_target": 30,
+  "previous_module": "Serverless: Lambda, DynamoDB, API Gateway, Step Functions, Cognito",
+  "next_module": "Choosing the Right Database",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

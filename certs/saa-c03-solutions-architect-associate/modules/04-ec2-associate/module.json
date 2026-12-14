@@ -1,0 +1,59 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 4,
+  "module_title": "Amazon EC2: Associate (IPs, Placement Groups, ENI, Hibernate)",
+  "slide_pages": [
+    78,
+    93
+  ],
+  "slide_topics": [
+    "Private vs Public IP (IPv4)",
+    "Elastic IPs",
+    "Elastic IP",
+    "Placement Groups",
+    "Placements Groups",
+    "Elastic Network Interfaces (ENI)",
+    "EC2 Hibernate",
+    "EC2 Hibernate – Good to know"
+  ],
+  "services": [
+    "Amazon EC2",
+    "Elastic IP",
+    "Placement groups",
+    "ENI",
+    "EC2 Hibernate"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.2 Design high-performing and elastic compute solutions"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.4 Determine high-performing and/or scalable network architectures"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.2 Design cost-optimized compute solutions"
+    }
+  ],
+  "question_target": 30,
+  "previous_module": "Amazon EC2: Basics",
+  "next_module": "EC2 Instance Storage: EBS, AMI, Instance Store, EFS",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

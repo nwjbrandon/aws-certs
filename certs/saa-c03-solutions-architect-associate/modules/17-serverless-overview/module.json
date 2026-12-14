@@ -1,0 +1,114 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 17,
+  "module_title": "Serverless: Lambda, DynamoDB, API Gateway, Step Functions, Cognito",
+  "slide_pages": [
+    446,
+    498
+  ],
+  "slide_topics": [
+    "What’s serverless?",
+    "Serverless in AWS",
+    "Why AWS Lambda",
+    "Benefits of AWS Lambda",
+    "AWS Lambda language support",
+    "AWS Lambda Integrations",
+    "Example: Serverless Thumbnail creation",
+    "Example: Serverless CRON Job",
+    "AWS Lambda Pricing: example",
+    "AWS Lambda Limits to Know - per region",
+    "Lambda Concurrency and Throttling",
+    "Lambda Concurrency Issue",
+    "Concurrency and Asynchronous Invocations",
+    "Cold Starts & Provisioned Concurrency",
+    "Reserved and Provisioned Concurrency",
+    "Lambda SnapStart",
+    "Customization At The Edge",
+    "CloudFront Functions & Lambda@Edge",
+    "CloudFront Functions",
+    "Lambda@Edge",
+    "CloudFront Functions vs. Lambda@Edge",
+    "CloudFront Functions vs. Lambda@Edge - Use Cases",
+    "Lambda by default",
+    "Lambda in VPC",
+    "Lambda with RDS Proxy",
+    "Invoking Lambda from RDS & Aurora",
+    "RDS Event Notifications",
+    "Amazon DynamoDB",
+    "DynamoDB - Basics",
+    "DynamoDB – Table example",
+    "DynamoDB – Read/Write Capacity Modes",
+    "DynamoDB Accelerator (DAX)",
+    "DynamoDB Accelerator (DAX) vs. ElastiCache",
+    "DynamoDB – Stream Processing",
+    "DynamoDB Streams",
+    "DynamoDB Global Tables",
+    "DynamoDB – Time To Live (TTL)",
+    "DynamoDB – Backups for disaster recovery",
+    "DynamoDB – Integration with Amazon S3",
+    "Example: Building a Serverless API",
+    "AWS API Gateway",
+    "API Gateway – Integrations High Level",
+    "API Gateway – AWS Service Integration",
+    "API Gateway - Endpoint Types",
+    "API Gateway – Security",
+    "AWS Step Functions",
+    "Amazon Cognito",
+    "Cognito User Pools (CUP) – User Features",
+    "Cognito User Pools (CUP) - Integrations",
+    "Cognito Identity Pools (Federated Identities)",
+    "Cognito Identity Pools – Diagram",
+    "Cognito Identity Pools"
+  ],
+  "services": [
+    "AWS Lambda",
+    "Amazon DynamoDB",
+    "DynamoDB Accelerator (DAX)",
+    "Amazon API Gateway",
+    "AWS Step Functions",
+    "Amazon Cognito",
+    "CloudFront Functions",
+    "Lambda@Edge"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.1 Design scalable and loosely coupled architectures"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.2 Design high-performing and elastic compute solutions"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.3 Determine high-performing database solutions"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.2 Design secure workloads and applications"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.2 Design cost-optimized compute solutions"
+    }
+  ],
+  "question_target": 70,
+  "previous_module": "Containers on AWS: ECS, Fargate, ECR, EKS",
+  "next_module": "Serverless Architectures",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

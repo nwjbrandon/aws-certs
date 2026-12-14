@@ -1,0 +1,272 @@
+# High Availability & Scalability: ELB and Auto Scaling
+
+SAA-C03, Module 06 · builds on Modules 03-05 (EC2, placement groups, AMIs and EBS)
+
+## Exam relevance
+
+- **2.1 Scalable and loosely coupled**: horizontal scaling behind a load balancer, stateless tiers,
+  externalised session state instead of sticky sessions.
+- **2.2 Highly available / fault tolerant**: multi-AZ Auto Scaling groups, health checks, cross-zone
+  load balancing, connection draining.
+- **3.2 High-performing, elastic compute**: scaling policies (target tracking, step, scheduled,
+  predictive), choosing good scaling metrics, warm-up and cooldown.
+- **3.4 High-performing network architectures**: choosing ALB vs NLB vs GWLB, static IPs, TLS
+  termination, SNI, path/host routing.
+- **4.2 Cost-optimized compute**: scaling in when idle, mixed instances with Spot, scheduled scaling,
+  avoiding over-provisioning.
+
+Expect many questions to combine an ALB or NLB with an Auto Scaling group across at least two AZs. The
+discriminators are usually layer (7 vs 4 vs 3), static IP needs, protocol (HTTP vs TCP/UDP), TLS and
+certificate handling, and which scaling policy fits the traffic pattern.
+
+## Core concepts
+
+### Scalability and availability
+
+- **Vertical scaling** (scale up/down): bigger instance. Simple, good for non-distributed systems such
+  as a single database, but has a hardware ceiling and usually needs a restart.
+- **Horizontal scaling** (scale out/in): more instances. Needs a distributed or stateless design. This
+  is what load balancers and Auto Scaling groups do.
+- **High availability**: run in at least two Availability Zones so the loss of one AZ (or a data center)
+  does not stop the service. Can be active-active (ELB + ASG multi-AZ) or active-passive (RDS Multi-AZ).
+- **Elasticity**: scale automatically with demand, so you pay only for what you need.
+
+### Elastic Load Balancing (ELB)
+
+A managed load balancer that AWS keeps highly available, scales, patches and monitors. It spreads load,
+exposes one DNS entry point, runs health checks, terminates TLS, can enforce stickiness and separates
+public traffic from private instances.
+
+**Health checks**: the load balancer probes each target on a protocol, port and path (for example
+HTTP `/health` on port 80). Unhealthy targets stop receiving traffic. Health checks are configured per
+target group.
+
+**Security groups**: the load balancer's security group allows HTTP/HTTPS from `0.0.0.0/0`; the
+instances' security group allows traffic only **from the load balancer's security group**. NLBs support
+security groups since August 2023 (they must be associated at creation).
+
+| | Application Load Balancer (ALB) | Network Load Balancer (NLB) | Gateway Load Balancer (GWLB) | Classic Load Balancer (CLB) |
+|---|---|---|---|---|
+| Layer | 7 (HTTP, HTTPS, gRPC, WebSocket, HTTP/2) | 4 (TCP, UDP, TLS, QUIC) | 3 (IP packets) using **GENEVE on port 6081** | 4 and 7 (legacy) |
+| Routing | Path, host header, HTTP headers, method, query string, source IP; redirects, fixed responses, weighted target groups | Flow hash per connection; listener per port | Transparent: sends all traffic to appliances and back | Basic |
+| Targets | EC2 instances, private IPs, Lambda functions, ECS tasks | EC2 instances, private IPs, an ALB | EC2 instances, private IPs (firewall/IDS appliances) | EC2 instances |
+| Static IP | No (use a fixed DNS name; put an NLB or Global Accelerator in front if needed) | **Yes, one per AZ; can attach Elastic IPs** | n/a | No |
+| Performance | Good | Millions of requests/s, ultra-low latency | High | Legacy |
+| Client IP seen by target | In `X-Forwarded-For` header (plus `X-Forwarded-Proto`, `X-Forwarded-Port`) | Preserved for instance targets (configurable for IP targets) | Preserved | X-Forwarded-For for HTTP |
+| Typical use | Microservices, containers, web apps, auth (Cognito/OIDC), WAF | Gaming, IoT, financial, TCP/UDP, static IP, PrivateLink service | Third-party virtual appliances: firewalls, IDS/IPS, deep packet inspection | Do not choose for new designs |
+
+- **ALB extras**: one ALB can front many apps via path- and host-based rules, dynamic port mapping
+  with ECS, authentication with Amazon Cognito or OIDC, AWS WAF integration, mutual TLS (mTLS) since
+  2023, and URL/host header rewrite rules (2025).
+- **NLB extras**: health checks over TCP, HTTP or HTTPS; can sit in front of an ALB (static IP + L7
+  routing); used to expose services through AWS PrivateLink; supports QUIC and, since November 2026,
+  mutual TLS on TLS listeners.
+- **GWLB** combines a transparent network gateway (single entry/exit point) with load balancing for
+  appliances. Route tables send traffic to a GWLB endpoint, the GWLB sends it to appliances, and
+  appliances return it.
+
+### Sticky sessions (session affinity)
+
+- Keep a client on the same target. Supported on CLB, ALB (cookies) and NLB (source IP affinity).
+- **Duration-based cookie**: generated by the load balancer: `AWSALB` (ALB), `AWSELB` (CLB).
+- **Application-based cookie**: the application sets a custom cookie (name chosen per target group;
+  `AWSALB`, `AWSALBAPP` and `AWSALBTG` are reserved), or the ALB uses `AWSALBAPP`.
+- Downside: can unbalance load. A more scalable design stores session state in ElastiCache or
+  DynamoDB and keeps the web tier stateless.
+
+### Cross-zone load balancing
+
+- With cross-zone on, each load balancer node spreads requests across all registered targets in all
+  enabled AZs. Without it, each node only uses targets in its own AZ, so uneven instance counts per AZ
+  lead to uneven load.
+
+| | Default | Inter-AZ data charge |
+|---|---|---|
+| ALB | **On** (can be turned off per target group) | No |
+| NLB | Off | Yes, if enabled |
+| GWLB | Off | Yes, if enabled |
+| CLB | Off when created by API/CLI (console enables it) | No |
+
+### TLS/SSL and certificates
+
+- The load balancer terminates TLS (the client to LB connection is encrypted) and can talk to targets
+  over HTTP inside the VPC, or re-encrypt with HTTPS to targets for end-to-end encryption.
+- Certificates come from **AWS Certificate Manager (ACM)** or can be imported. ACM public certificates
+  for ELB are free and renew automatically when DNS validation stays in place. You set a default
+  certificate and can add more; choose a **security policy** to control TLS versions and ciphers.
+- **SNI (Server Name Indication)** lets one listener serve several certificates; the client says which
+  hostname it wants during the TLS handshake. Supported by **ALB, NLB and CloudFront**, not CLB (CLB
+  needs one load balancer per certificate).
+- ACM certificates are Regional. The certificate must be in the same Region as the load balancer
+  (CloudFront needs certificates in us-east-1).
+- ACM public certificates now have a maximum validity of **198 days** (since early 2026; previously
+  395 days), with automatic renewal starting 45 days before expiry. ACM-issued **exportable** public
+  certificates (June 2025) can also be used on EC2 or on premises, for a fee.
+- **ACM Private CA** (AWS Private Certificate Authority) issues private certificates for internal names.
+
+### Connection draining / deregistration delay
+
+- When a target is deregistered or becomes unhealthy, the load balancer stops sending new requests but
+  lets in-flight requests finish for the **deregistration delay** (ALB/NLB; called connection draining
+  on CLB). Range 0-3600 seconds, **default 300 seconds**. Lower it for short requests to speed up
+  scale-in and deployments; set it to 0 to disable.
+
+### Amazon EC2 Auto Scaling
+
+- An **Auto Scaling group (ASG)** keeps a **minimum**, **desired** and **maximum** number of instances,
+  replaces unhealthy instances and scales out/in. The service is free; you pay for the instances.
+- Uses a **launch template** (AMI, instance type, key pair, security groups, user data, EBS, IAM role,
+  network). Launch configurations are legacy: no new instance types since 2023 and not available to
+  accounts created after 1 October 2024.
+- Spread across multiple subnets in different AZs; ASG rebalances across AZs.
+- Attached to load balancer target groups so new instances are registered automatically.
+- **Health checks**: EC2 status checks by default. Enable **ELB health checks** so instances that fail
+  the load balancer check are replaced, not just removed from rotation. The **health check grace
+  period** stops new instances being judged before they finish booting.
+- **Mixed instances policy**: several instance types and a mix of On-Demand and Spot with allocation
+  strategies (for example price-capacity-optimized for Spot). **Capacity Rebalancing** replaces Spot
+  instances at elevated interruption risk.
+- **Lifecycle hooks** pause instances at launch or termination to run custom actions (install,
+  drain, copy logs).
+- **Instance refresh** rolls out a new launch template version with a minimum healthy percentage.
+- **Warm pools** keep pre-initialised instances stopped, hibernated or running for faster scale-out.
+- **Termination policy (default)**: choose the AZ with the most instances, then (by allocation
+  strategy) the instance with the oldest launch template or configuration, then the one closest to
+  the next billing hour. Instance **scale-in protection** excludes specific instances.
+
+### Scaling policies
+
+| Policy | How it works | Use when |
+|---|---|---|
+| **Target tracking** | Keep a metric near a target value, for example average CPU 50% or `ALBRequestCountPerTarget` 1,000. ASG creates and manages the CloudWatch alarms | Default choice, simplest |
+| **Step scaling** | CloudWatch alarm thresholds map to steps (CPU > 70% add 2, > 85% add 4) | You need different responses for different breach sizes |
+| **Simple scaling** | One alarm, one adjustment, then wait for the cooldown | Legacy; prefer step or target tracking |
+| **Scheduled** | Change min/desired/max at set times | Known patterns: business hours, a sale at 9 a.m. Friday |
+| **Predictive** | ML forecast from 14 days of history; launches capacity ahead of daily/weekly cycles | Recurring, cyclical load where instances need time to warm up |
+
+- **Good metrics**: `CPUUtilization`, `RequestCountPerTarget`, average `NetworkIn`/`NetworkOut`, or a
+  custom application metric (for example queue backlog per instance for SQS workers).
+- **Cooldown**: after a simple scaling activity, the ASG waits (default **300 seconds**) before another
+  simple scaling action, so metrics can stabilise. **Default instance warmup** (recommended) tells
+  target tracking and step policies how long new instances take before their metrics count.
+- Faster scaling: use a golden AMI to shorten boot, enable detailed (1-minute) monitoring, and since
+  November 2024 target tracking can use **high-resolution metrics** (down to 10-second periods).
+
+## Decision tables
+
+| Scenario says... | Pick |
+|---|---|
+| HTTP/HTTPS, path or host routing, microservices, containers, Lambda targets | ALB |
+| Authenticate users at the load balancer (Cognito/OIDC) or attach AWS WAF | ALB |
+| TCP/UDP, millions of requests per second, ultra-low latency | NLB |
+| Static IP / Elastic IP per AZ for allow lists | NLB (or Global Accelerator) |
+| Static IP **and** HTTP path routing | NLB in front of an ALB (ALB target type) |
+| Expose a service to other VPCs/accounts through PrivateLink | NLB (or GWLB for appliances) |
+| Insert third-party firewalls/IDS transparently, GENEVE 6081 | GWLB |
+| Multiple HTTPS domains with different certificates on one LB | ALB or NLB with SNI |
+| Keep a user on the same instance for session data | Sticky sessions (better: ElastiCache/DynamoDB sessions) |
+| Uneven instances per AZ causing uneven load on NLB | Enable cross-zone load balancing |
+| Keep requests from failing during scale-in or deploys | Deregistration delay (connection draining) |
+| Keep average CPU at 40% | Target tracking |
+| Known traffic spike at a fixed time | Scheduled scaling |
+| Daily/weekly repeating pattern, slow-booting app | Predictive scaling (+ warm pools) |
+| Replace instances that fail the app health check | ASG with ELB health checks |
+| Roll out a new AMI with minimal disruption | Instance refresh |
+| Run a script before an instance is terminated | Lifecycle hook |
+| Reduce cost for fault-tolerant stateless fleet | Mixed instances policy with Spot + On-Demand base |
+
+## Architecture patterns
+
+**Classic three-AZ web tier**
+
+```
+Route 53 -> ALB (public subnets, 3 AZs, HTTPS with ACM cert, SNI)
+              |  target group, health check /health
+              v
+          Auto Scaling group (private subnets, 3 AZs, min 3, launch template, golden AMI)
+              |  target tracking: ALBRequestCountPerTarget
+              v
+          Session state in ElastiCache / DynamoDB, data in RDS Multi-AZ
+```
+
+**Static IP with L7 routing**: Clients -> NLB (Elastic IP per AZ) -> ALB target group -> ASG.
+
+**Inspection VPC**: Internet gateway ingress route -> GWLB endpoint -> GWLB -> firewall appliances
+(ASG) -> back to GWLB endpoint -> application subnets.
+
+**Queue workers**: SQS queue -> ASG of workers scaling on a custom metric "backlog per instance"
+(ApproximateNumberOfMessagesVisible / running instances) with target tracking.
+
+## Recent changes
+
+Exam items lag behind launches. Practice-question answer keys in this module do not depend on any
+change listed here; where a number changed, explanations give both the old and new value.
+
+- **Launch configurations retired for new accounts (1 Oct 2024)**: only launch templates for accounts
+  created after that date; existing users should migrate.
+- **Highly responsive target tracking (Nov 2024)**: target tracking on high-resolution CloudWatch
+  metrics (periods down to 10 seconds).
+- **NLB security groups (Aug 2023)**, **NLB QUIC support**, and **NLB mutual TLS (Nov 2026)**.
+- **ALB mutual TLS (Nov 2023)**, **automatic target weights** (anomaly mitigation), **URL and host
+  header rewrite (2025)**.
+- **Public IPv4 charges (Feb 2024)** apply to internet-facing load balancer nodes as well.
+- **ACM**: public certificate validity reduced to 198 days (2026); exportable public certificates (2025).
+- **Warm pools** now work with mixed instances policies (Nov 2025).
+- **Elastic Load Balancing for Envoy (Nov 2026)**: a new managed Envoy-based load balancer type; too
+  new for SAA-C03, background only.
+
+## Exam traps
+
+- ALB does **not** give static IPs. "Static IP / whitelist" points to NLB or Global Accelerator.
+- CLB does not support SNI; one certificate per CLB. Do not choose CLB for new designs.
+- GWLB is for appliances (layer 3, GENEVE 6081), not for web apps.
+- NLB cross-zone is off by default and costs inter-AZ data when enabled; ALB cross-zone is on and free.
+- Sticky sessions keep users on one target but can overload it; stateless + external session store is
+  the scalable answer.
+- An ASG using only EC2 health checks will keep an instance whose app is broken; enable ELB health checks.
+- The client IP behind an ALB is in `X-Forwarded-For`; the source address the instance sees is the ALB's.
+- Instance security groups should reference the load balancer's security group, not 0.0.0.0/0.
+- Scheduled scaling is for known times; predictive scaling is for recurring patterns learnt from history;
+  target tracking is for keeping a metric steady.
+- Cooldowns apply to simple scaling; use default instance warmup for target tracking/step.
+- ACM certificates are Regional and must be in the load balancer's Region.
+- Vertical scaling has a ceiling and usually downtime; "unpredictable growth" points to horizontal scaling.
+- Deregistration delay default is 300 seconds; long values slow down scale-in and deployments.
+
+## Key takeaways
+
+- Horizontal scaling + multiple AZs = scalable and highly available.
+- ALB: layer 7, path/host/header routing, Lambda/ECS/IP targets, X-Forwarded-For.
+- NLB: layer 4, TCP/UDP/TLS, static IP per AZ, Elastic IPs, extreme performance, PrivateLink.
+- GWLB: layer 3 appliances, GENEVE port 6081.
+- CLB: legacy; no SNI.
+- Health checks run per target group; unhealthy targets get no traffic.
+- Instances allow traffic only from the load balancer's security group.
+- Sticky cookies: AWSALB, AWSALBAPP, AWSELB; prefer external session state.
+- Cross-zone: ALB on/free, NLB and GWLB off/paid.
+- SNI = many certificates on one ALB/NLB listener.
+- ACM public certificates are free on ELB, Regional, auto-renewed, now 198-day validity.
+- Deregistration delay default 300 s (0-3600).
+- ASG: min/desired/max, launch template, multi-AZ, ELB health checks, grace period.
+- Target tracking first; step for graduated responses; scheduled for known times; predictive for cycles.
+- Cooldown default 300 s; set default instance warmup.
+- Scale on CPU, RequestCountPerTarget, network, or custom metrics such as queue backlog per instance.
+- Warm pools and golden AMIs speed up scale-out; lifecycle hooks run custom actions.
+- Mixed instances with Spot cut cost for stateless fleets.
+
+## Further reading
+
+- https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html
+- https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html
+- https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html
+- https://docs.aws.amazon.com/elasticloadbalancing/latest/gateway/introduction.html
+- https://docs.aws.amazon.com/elasticloadbalancing/latest/application/sticky-sessions.html
+- https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/how-elastic-load-balancing-works.html
+- https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-https-listener.html
+- https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html
+- https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html
+- https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scale-based-on-demand.html
+- https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-predictive-scaling.html
+- https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-scaling-cooldowns.html
+- https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-warm-pools.html
+- https://aws.amazon.com/elasticloadbalancing/features/

@@ -1,0 +1,76 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 8,
+  "module_title": "Amazon Route 53",
+  "slide_pages": [
+    194,
+    227
+  ],
+  "slide_topics": [
+    "What is DNS?",
+    "DNS Terminologies",
+    "How DNS Works",
+    "Route 53 – Records",
+    "Route 53 – Record Types",
+    "Route 53 – Hosted Zones",
+    "Route 53 – Public vs. Private Hosted Zones",
+    "Route 53 – Records TTL (Time To Live)",
+    "CNAME vs Alias",
+    "Route 53 – Alias Records",
+    "Route 53 – Alias Records Targets",
+    "Route 53 – Routing Policies",
+    "Routing Policies – Simple",
+    "Routing Policies – Weighted",
+    "Routing Policies – Latency-based",
+    "Route 53 – Health Checks",
+    "Health Checks – Monitor an Endpoint",
+    "Route 53 – Calculated Health Checks",
+    "Health Checks – Private Hosted Zones",
+    "Routing Policies – Failover (Active-Passive)",
+    "Routing Policies – Geolocation",
+    "Routing Policies – Geoproximity",
+    "Routing Policies – IP-based Routing",
+    "Routing Policies – Multi-Value",
+    "Domain Registar vs. DNS Service",
+    "GoDaddy as Registrar & Route 53 as DNS Service",
+    "3rd Party Registrar with Amazon Route 53",
+    "Route 53 – Hybrid DNS",
+    "Route 53 – Resolver Endpoints"
+  ],
+  "services": [
+    "Amazon Route 53"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.2 Design highly available and/or fault-tolerant architectures"
+    },
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.4 Determine high-performing and/or scalable network architectures"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.4 Design cost-optimized network architectures"
+    }
+  ],
+  "question_target": 45,
+  "previous_module": "Amazon RDS, Aurora & ElastiCache",
+  "next_module": "Classic Solutions Architecture and Elastic Beanstalk",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

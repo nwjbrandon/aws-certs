@@ -1,0 +1,74 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 12,
+  "module_title": "Amazon S3: Security (Encryption, CORS, Object Lock, Access Points)",
+  "slide_pages": [
+    314,
+    339
+  ],
+  "slide_topics": [
+    "Amazon S3 – Object Encryption",
+    "Amazon S3 Encryption – SSE-S3",
+    "Amazon S3 Encryption – SSE-KMS",
+    "SSE-KMS Limitation",
+    "Amazon S3 Encryption – DSSE-KMS",
+    "Amazon S3 Encryption – SSE-C",
+    "Amazon S3 Encryption – Client-Side Encryption",
+    "Amazon S3 – Encryption in transit (SSL/TLS)",
+    "Amazon S3 – Force Encryption in Transit",
+    "Amazon S3 – Default Encryption vs. Bucket Policies",
+    "What is CORS?",
+    "Amazon S3 – CORS",
+    "Amazon S3 – MFA Delete",
+    "S3 Access Logs",
+    "S3 Access Logs: Warning",
+    "Amazon S3 – Pre-Signed URLs",
+    "S3 Glacier Vault Lock",
+    "S3 Object Lock (versioning must be enabled)",
+    "S3 – Access Points",
+    "S3 – Access Points – VPC Origin",
+    "S3 – Multi-Region Access Points",
+    "Multi-Region Access Points – Failover Controls",
+    "S3 Object Lambda"
+  ],
+  "services": [
+    "Amazon S3",
+    "AWS KMS",
+    "S3 Object Lock",
+    "S3 Access Points",
+    "S3 Object Lambda"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.3 Determine appropriate data security controls"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.1 Design secure access to AWS resources"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.2 Design secure workloads and applications"
+    }
+  ],
+  "question_target": 50,
+  "previous_module": "Amazon S3: Advanced (Lifecycle, Events, Performance, Batch, Storage Lens)",
+  "next_module": "Amazon CloudFront & AWS Global Accelerator",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

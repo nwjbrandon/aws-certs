@@ -1,0 +1,71 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 5,
+  "module_title": "EC2 Instance Storage: EBS, AMI, Instance Store, EFS",
+  "slide_pages": [
+    94,
+    118
+  ],
+  "slide_topics": [
+    "What’s an EBS Volume?",
+    "EBS Volume",
+    "EBS Volume - Example",
+    "EBS – Delete on Termination attribute",
+    "EBS Snapshots",
+    "EBS Snapshots Features",
+    "AMI Overview",
+    "AMI Process (from an EC2 instance)",
+    "EC2 Instance Store",
+    "Very high IOPS",
+    "EBS Volume Types",
+    "EBS Volume Types Use cases",
+    "EBS – Volume Types Summary",
+    "EBS Multi-Attach – io1/io2 family",
+    "EBS Encryption",
+    "Encryption: encrypt an unencrypted EBS volume",
+    "Amazon EFS – Elastic File System",
+    "EFS – Performance & Storage Classes",
+    "EFS – Storage Classes",
+    "EBS vs EFS – Elastic Block Storage",
+    "EBS vs EFS – Elastic File System"
+  ],
+  "services": [
+    "Amazon EBS",
+    "AMI",
+    "EC2 instance store",
+    "Amazon EFS"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.1 Determine high-performing and/or scalable storage solutions"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.1 Design cost-optimized storage solutions"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.3 Determine appropriate data security controls"
+    }
+  ],
+  "question_target": 50,
+  "previous_module": "Amazon EC2: Associate (IPs, Placement Groups, ENI, Hibernate)",
+  "next_module": "High Availability & Scalability: ELB and Auto Scaling",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

@@ -1,0 +1,86 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 7,
+  "module_title": "Amazon RDS, Aurora & ElastiCache",
+  "slide_pages": [
+    161,
+    193
+  ],
+  "slide_topics": [
+    "Amazon RDS Overview",
+    "Advantage over using RDS versus deploying",
+    "RDS – Storage Auto Scaling",
+    "RDS Read Replicas for read scalability",
+    "RDS Read Replicas – Use Cases",
+    "RDS Read Replicas – Network Cost",
+    "RDS Multi AZ (Disaster Recovery)",
+    "RDS – From Single-AZ to Multi-AZ",
+    "RDS Custom",
+    "Amazon Aurora",
+    "Aurora High Availability and Read Scaling",
+    "Aurora DB Cluster",
+    "Features of Aurora",
+    "Aurora Replicas - Auto Scaling",
+    "Aurora – Custom Endpoints",
+    "Aurora Serverless",
+    "Global Aurora",
+    "Aurora Machine Learning",
+    "Babelfish for Aurora PostgreSQL",
+    "RDS Backups",
+    "Aurora Backups",
+    "RDS & Aurora Restore options",
+    "Aurora Database Cloning",
+    "RDS & Aurora Security",
+    "Amazon RDS Proxy",
+    "Amazon ElastiCache Overview",
+    "ElastiCache",
+    "ElastiCache – Redis vs Memcached",
+    "ElastiCache – Cache Security",
+    "Patterns for ElastiCache",
+    "ElastiCache – Redis Use Case"
+  ],
+  "services": [
+    "Amazon RDS",
+    "Amazon Aurora",
+    "Amazon Aurora Serverless",
+    "Amazon RDS Proxy",
+    "Amazon ElastiCache"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "3. Design High-Performing Architectures (24%)",
+      "task": "3.3 Determine high-performing database solutions"
+    },
+    {
+      "domain": "2. Design Resilient Architectures (26%)",
+      "task": "2.2 Design highly available and/or fault-tolerant architectures"
+    },
+    {
+      "domain": "4. Design Cost-Optimized Architectures (20%)",
+      "task": "4.3 Design cost-optimized database solutions"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.3 Determine appropriate data security controls"
+    }
+  ],
+  "question_target": 60,
+  "previous_module": "High Availability & Scalability: ELB and Auto Scaling",
+  "next_module": "Amazon Route 53",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}

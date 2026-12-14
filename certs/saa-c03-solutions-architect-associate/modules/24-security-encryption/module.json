@@ -1,0 +1,91 @@
+{
+  "cert_code": "SAA-C03",
+  "cert_title": "AWS Certified Solutions Architect - Associate",
+  "module_number": 24,
+  "module_title": "Security & Encryption: KMS, SSM Parameter Store, Secrets Manager, ACM, CloudHSM, WAF, Shield, GuardDuty, Inspector, Macie",
+  "slide_pages": [
+    656,
+    704
+  ],
+  "slide_topics": [
+    "Why encryption?",
+    "AWS KMS (Key Management Service)",
+    "KMS Keys Types",
+    "Copying Snapshots across regions",
+    "KMS Key Policies",
+    "Copying Snapshots across accounts",
+    "KMS Multi-Region Keys",
+    "DynamoDB Global Tables and KMS Multi-",
+    "Global Aurora and KMS Multi-Region Keys",
+    "S3 Replication",
+    "AMI Sharing Process Encrypted via KMS",
+    "SSM Parameter Store",
+    "SSM Parameter Store Hierarchy",
+    "Standard and advanced parameter tiers",
+    "Parameters Policies (for advanced parameters)",
+    "AWS Secrets Manager",
+    "AWS Secrets Manager – Multi-Region Secrets",
+    "AWS Certificate Manager (ACM)",
+    "ACM – Requesting Public Certificates",
+    "ACM – Importing Public Certificates",
+    "ACM – Integration with ALB",
+    "API Gateway - Endpoint Types",
+    "ACM – Integration with API Gateway",
+    "CloudHSM",
+    "CloudHSM Diagram",
+    "CloudHSM – High Availability",
+    "CloudHSM – Integration with AWS Services",
+    "CloudHSM vs. KMS",
+    "AWS WAF – Web Application Firewall",
+    "WAF – Fixed IP while using WAF with a Load",
+    "AWS Shield: protect from DDoS attack",
+    "AWS Firewall Manager",
+    "WAF vs. Firewall Manager vs. Shield",
+    "AWS Best Practices for DDoS Resiliency",
+    "Amazon GuardDuty",
+    "Amazon Inspector",
+    "What does Amazon Inspector evaluate?",
+    "AWS Macie"
+  ],
+  "services": [
+    "AWS KMS",
+    "AWS Systems Manager Parameter Store",
+    "AWS Secrets Manager",
+    "AWS Certificate Manager",
+    "AWS CloudHSM",
+    "AWS WAF",
+    "AWS Shield",
+    "AWS Firewall Manager",
+    "Amazon GuardDuty",
+    "Amazon Inspector",
+    "Amazon Macie"
+  ],
+  "exam_tasks": [
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.2 Design secure workloads and applications"
+    },
+    {
+      "domain": "1. Design Secure Architectures (30%)",
+      "task": "1.3 Determine appropriate data security controls"
+    }
+  ],
+  "question_target": 65,
+  "previous_module": "Advanced Identity: Organizations, SCPs, IAM Identity Center, Directory Service, Control Tower",
+  "next_module": "Amazon VPC and Hybrid Networking",
+  "exam_format": {
+    "scored_questions": 50,
+    "unscored_questions": 15,
+    "total_questions": 65,
+    "minutes": 130,
+    "passing_score": 720,
+    "score_range": "100-1000",
+    "scoring": "compensatory; no penalty for guessing",
+    "question_types": [
+      "Multiple choice: one correct response and three distractors",
+      "Multiple response: two or more correct responses out of five or more options"
+    ],
+    "cost_usd": 150
+  },
+  "exam_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html"
+}
