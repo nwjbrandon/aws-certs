@@ -5,3 +5,5 @@ __pycache__/
 # Course slides are copyrighted and "not for distribution": keep them and their text local only
 *.pdf
 _sources/slides/
+# Compiled study PDFs (built from this repo's own notes and questions, no slide content)
+!certs/saa-c03-solutions-architect-associate/pdfs/*.pdf
